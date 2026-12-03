@@ -25,7 +25,7 @@ window.DEMO_FORM_CONFIG = {
       "Choose any of Authzen Intelligence's software platforms or select General for custom work-related demos. Our solutions team will confirm a tailored 1-on-1 walkthrough.",
     responseTimeText: "Direct reply from Authzen Solutions Team",
     receiverName: "Authzen Solutions Team",
-    contactEmail: ["info@authzeni.in", "niteshmehta616@gmail.com"]
+    contactEmail: "you@yourdomain.com"
   },
 
   // --------------------------------------------------------------------------
@@ -53,7 +53,7 @@ window.DEMO_FORM_CONFIG = {
       publicKey: "YOUR_EMAILJS_PUBLIC_KEY",   // Account -> API Keys -> Public Key
       serviceId: "YOUR_EMAILJS_SERVICE_ID",   // Email Services -> Service ID (your SMTP)
       templateId: "YOUR_EMAILJS_TEMPLATE_ID", // Email Templates -> Template ID
-      toEmail: "info@authzeni.in"             // Recipient inbox
+      toEmail: "you@yourdomain.com"           // Recipient inbox
     },
 
     // Option C: Web3Forms (Free Access Key: https://web3forms.com/)
@@ -63,7 +63,7 @@ window.DEMO_FORM_CONFIG = {
 
     // Option D: FormSubmit (No account needed — confirms email on 1st submit)
     formsubmit: {
-      toEmail: "info@authzeni.in"          // Replace with info@authzeni.in to activate
+      toEmail: "YOUR_RECEIVER_EMAIL"          // Replace with your email to activate
     }
   },
 

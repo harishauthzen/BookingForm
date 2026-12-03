@@ -1,7 +1,7 @@
 <?php
 /**
  * ============================================================================
- * AUTHZEN INTELLIGENCE — DIRECT CUSTOM SMTP CONFIGURATION TEMPLATE
+ * DIRECT CUSTOM SMTP CONFIGURATION TEMPLATE (Safe for GitHub)
  * ============================================================================
  * Copy this file to `smtp-config.php` (ideally OUTSIDE public_html at
  * `/home/<your_cpanel_user>/private/smtp-config.php`) and fill in your real
@@ -16,24 +16,23 @@ if (PHP_SAPI !== 'cli' && realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE
 }
 
 return [
-    'host'       => 'mail.altishub.in',
-    'port'       => 465,                  // 465 for 'ssl', 587 for 'tls'
-    'encryption' => 'ssl',                // 'ssl', 'tls', or 'none'
-    'username'   => 'no-reply@altishub.in',
-    'password'   => 'R|v=0w|h[Q*B',
+    'host'       => 'mail.yourdomain.com',
+    'port'       => 465,                     // 465 for 'ssl', 587 for 'tls'
+    'encryption' => 'ssl',                   // 'ssl', 'tls', or 'none'
+    'username'   => 'noreply@yourdomain.com',
+    'password'   => 'YOUR_SMTP_PASSWORD',
 
-    'from_email' => 'no-reply@altishub.in',
-    'from_name'  => 'Authzen Intelligence Demo Desk',
+    'from_email' => 'noreply@yourdomain.com',
+    'from_name'  => 'Your Company Name',
 
-    'to_email'   => ['niteshmehta616@gmail.com', 'info@authzeni.in'],
-    'to_name'    => 'Authzen Solutions Team',
+    // Single email or array: ['you@yourdomain.com', 'team@yourdomain.com']
+    'to_email'   => 'you@yourdomain.com',
+    'to_name'    => 'Your Team',
     'cc_emails'  => [],
 
     'allowed_origins' => [
-        'https://authzeni.in',
-        'https://www.authzeni.in',
-        'https://altishub.in',
-        'https://www.altishub.in',
+        'https://yourdomain.com',
+        'https://www.yourdomain.com',
     ],
 
     'send_auto_reply'   => true,

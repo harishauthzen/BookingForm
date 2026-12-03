@@ -343,7 +343,12 @@
   function isPlaceholder(val) {
     if (!val || typeof val !== "string") return true;
     const trimmed = val.trim();
-    return trimmed.length === 0 || trimmed.startsWith("YOUR_") || trimmed === "you@yourcompany.com";
+    return (
+      trimmed.length === 0 ||
+      trimmed.startsWith("YOUR_") ||
+      trimmed === "you@yourcompany.com" ||
+      trimmed === "you@yourdomain.com"
+    );
   }
 
   function isEmailConfigured() {
@@ -946,7 +951,7 @@
   async function sendViaEmailJS(ejConfig, payload) {
     const templateParams = {
       to_name: (CONFIG.brand && CONFIG.brand.receiverName) || "Authzen Solutions Team",
-      to_email: ejConfig.toEmail || "info@authzeni.in",
+      to_email: ejConfig.toEmail || "you@yourdomain.com",
       from_name: payload.name,
       user_name: payload.name,
       user_email: payload.email,
@@ -1041,7 +1046,7 @@
   }
 
   function buildEmailPreviewText(payload) {
-    const toEmail = (CONFIG.brand && CONFIG.brand.contactEmail) || "info@authzeni.in";
+    const toEmail = (CONFIG.brand && CONFIG.brand.contactEmail) || "you@yourdomain.com";
     return [
       `To:       ${toEmail}`,
       `Reply-To: ${payload.name} <${payload.email}>`,
@@ -1089,7 +1094,7 @@
       "PRODID:-//Authzen Intelligence//Demo Scheduler//EN",
       "CALSCALE:GREGORIAN",
       "BEGIN:VEVENT",
-      `UID:${payload.referenceId}@authzeni.in`,
+      `UID:${payload.referenceId}@yourdomain.com`,
       `DTSTAMP:${fmtUtcNow()}`,
       `DTSTART:${fmtLocal(startDate)}`,
       `DTEND:${fmtLocal(endDate)}`,
@@ -1147,7 +1152,7 @@
       els.previewModeBadge.classList.remove("hidden");
       els.successTitle.textContent = "Schedule Preview Ready";
       els.successDesc.textContent =
-        "Your Calendly-style booking form works! Upload these files with smtp-config.php to cPanel to email bookings live to info@authzeni.in.";
+        "Your Calendly-style booking form works! Upload these files with smtp-config.php to cPanel to send live booking emails.";
       els.payloadCode.textContent = buildEmailPreviewText(payload);
       els.payloadPreview.classList.remove("hidden");
     } else {
