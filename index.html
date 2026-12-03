@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Product Demo | Authzen Intelligence</title>
+    <meta
+      name="description"
+      content="Schedule a personalized 1-on-1 live software demo for AltisHub, Transnational Voyages, RayOps, PrimeHost, or Authzen Portal."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <!-- Minimal Clean Top Navbar -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a
+          href="https://authzeni.in/products.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="brand"
+          id="brand-link"
+          aria-label="Authzen Intelligence Products"
+        >
+          <span class="brand-mark" id="brand-mark">AZ</span>
+          <span class="brand-name" id="brand-name">Product Demo Book</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Calendly-Style Unified Scheduling Container -->
+    <main class="main-wrap">
+      <div class="container">
+        <!-- Top Stepper Bar -->
+        <nav class="stepper" aria-label="Booking progress">
+          <button
+            type="button"
+            class="step-pill active"
+            id="step-tab-1"
+            data-step="1"
+          >
+            <span class="step-num">1</span>
+            <span>Select Software</span>
+          </button>
+          <span class="step-connector" aria-hidden="true"></span>
+          <button
+            type="button"
+            class="step-pill"
+            id="step-tab-2"
+            data-step="2"
+            disabled
+          >
+            <span class="step-num">2</span>
+            <span>Date &amp; Time</span>
+          </button>
+          <span class="step-connector" aria-hidden="true"></span>
+          <button
+            type="button"
+            class="step-pill"
+            id="step-tab-3"
+            data-step="3"
+            disabled
+          >
+            <span class="step-num">3</span>
+            <span>Enter Details</span>
+          </button>
+        </nav>
+
+        <!-- Main Unified Calendly Card -->
+        <div class="scheduler-card" id="scheduler-card">
+          <!-- LEFT SIDEBAR: Meeting Details & Dynamic Product Summary -->
+          <aside class="meeting-sidebar" aria-label="Meeting summary">
+            <div class="sidebar-top-row">
+              <button
+                type="button"
+                class="back-circle-btn hidden"
+                id="sidebar-back-btn"
+                aria-label="Go back to previous step"
+                title="Go back"
+              >
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+
+              <div class="host-row">
+                <div class="host-avatar" id="host-avatar" aria-hidden="true">
+                  AZ
+                </div>
+                <div class="host-meta">
+                  <span class="host-org" id="host-org"
+                    >Authzen Intelligence</span
+                  >
+                  <span class="host-team">1-on-1 Live Walkthrough</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event / Product Heading -->
+            <div class="event-header">
+              <div
+                class="event-product-badge hidden"
+                id="sidebar-product-badge"
+              >
+                <span
+                  class="event-badge-icon"
+                  id="sidebar-product-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="event-badge-cat" id="sidebar-product-cat"
+                  >Category</span
+                >
+              </div>
+              <h1 class="event-title" id="sidebar-event-title">
+                Software Product Demo
+              </h1>
+              <p class="event-subtitle" id="sidebar-event-subtitle">
+                Select a software platform — or choose General for other
+                work-related inquiries — to preview the agenda and pick a
+                meeting time.
+              </p>
+            </div>
+
+            <!-- Calendly Icon Meta List -->
+            <ul class="event-meta-list">
+              <li>
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span id="sidebar-duration">25–30 min live session</span>
+              </li>
+              <li>
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                  <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                </svg>
+                <span
+                  >Web conferencing details provided upon confirmation.</span
+                >
+              </li>
+              <li class="meta-schedule-item hidden" id="sidebar-schedule-item">
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span id="sidebar-schedule-text">—</span>
+              </li>
+              <li>
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                  ></path>
+                </svg>
+                <span id="sidebar-timezone">India Standard Time</span>
+              </li>
+            </ul>
+
+            <!-- Dynamic Demo Agenda (visible when a product is selected) -->
+            <div class="sidebar-agenda hidden" id="sidebar-agenda">
+              <div class="sidebar-divider"></div>
+              <p class="agenda-label">Demo Agenda</p>
+              <div class="agenda-tags" id="sidebar-tags"></div>
+              <ul class="agenda-list" id="sidebar-highlights"></ul>
+            </div>
+
+            <div class="sidebar-footer">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <span>Zero database — emailed directly via SMTP</span>
+            </div>
+          </aside>
+
+          <!-- RIGHT WORKSPACE: Multi-Step Calendly Booking Flow -->
+          <section class="booking-workspace" aria-label="Schedule demo steps">
+            <!-- ============================================================
+               STEP 1: SELECT SOFTWARE PLATFORM (5 Authzen Products)
+               ============================================================ -->
+            <div class="step-panel" id="panel-step-1">
+              <div class="panel-header">
+                <h2 class="panel-title">Select a Software Platform</h2>
+                <p class="panel-desc">
+                  Choose which product you would like a live demo of (click
+                  again to unselect).
+                </p>
+              </div>
+
+              <fieldset class="product-fieldset" id="software-fieldset">
+                <legend class="sr-only">Authzen software products</legend>
+                <div
+                  class="product-list"
+                  id="product-list"
+                  role="radiogroup"
+                  aria-label="Authzen software products"
+                >
+                  <!-- Rendered dynamically from config.js -->
+                </div>
+                <p class="error-msg" id="software-error" role="alert"></p>
+              </fieldset>
+
+              <div class="step-footer-actions">
+                <button
+                  type="button"
+                  class="primary-btn"
+                  id="to-step-2-btn"
+                  disabled
+                >
+                  <span>Choose Date &amp; Time</span>
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="ghost-link-btn"
+                  id="skip-to-details-from-1"
+                  disabled
+                >
+                  Skip date &amp; enter details directly
+                </button>
+              </div>
+            </div>
+
+            <!-- ============================================================
+               STEP 2: CALENDLY-STYLE DATE & TIME PICKER
+               ============================================================ -->
+            <div class="step-panel hidden" id="panel-step-2">
+              <div class="panel-header">
+                <h2 class="panel-title">Select a Date &amp; Time</h2>
+                <p class="panel-desc">
+                  Pick a preferred day on the calendar and choose an available
+                  time slot.
+                </p>
+              </div>
+
+              <div class="datetime-grid">
+                <!-- Month Calendar -->
+                <div class="calendar-pane">
+                  <div class="calendar-nav">
+                    <button
+                      type="button"
+                      class="cal-arrow-btn"
+                      id="cal-prev-btn"
+                      aria-label="Previous month"
+                    >
+                      <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                      </svg>
+                    </button>
+                    <span class="cal-month-label" id="cal-month-label"
+                      >December 2026</span
+                    >
+                    <button
+                      type="button"
+                      class="cal-arrow-btn"
+                      id="cal-next-btn"
+                      aria-label="Next month"
+                    >
+                      <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="cal-weekdays" aria-hidden="true">
+                    <span>SUN</span><span>MON</span><span>TUE</span
+                    ><span>WED</span><span>THU</span><span>FRI</span
+                    ><span>SAT</span>
+                  </div>
+
+                  <div
+                    class="cal-days"
+                    id="cal-days"
+                    role="grid"
+                    aria-label="Available dates"
+                  >
+                    <!-- Calendar day buttons generated by app.js -->
+                  </div>
+
+                  <!-- Timezone Selector -->
+                  <div class="timezone-box">
+                    <label for="timezone-select" class="tz-label"
+                      >Time zone</label
+                    >
+                    <div class="tz-select-wrap">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path
+                          d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                        ></path>
+                      </svg>
+                      <select
+                        id="timezone-select"
+                        class="tz-select"
+                        aria-label="Select time zone"
+                      >
+                        <option value="Asia/Kolkata">
+                          India Standard Time (IST, UTC+05:30)
+                        </option>
+                        <option value="Asia/Dubai">
+                          Gulf Standard Time (GST, UTC+04:00)
+                        </option>
+                        <option value="Europe/London">London (GMT/BST)</option>
+                        <option value="America/New_York">
+                          Eastern Time — US &amp; Canada (EST/EDT)
+                        </option>
+                        <option value="America/Los_Angeles">
+                          Pacific Time — US &amp; Canada (PST/PDT)
+                        </option>
+                        <option value="Asia/Singapore">
+                          Singapore Standard Time (SGT, UTC+08:00)
+                        </option>
+                        <option value="UTC">
+                          Coordinated Universal Time (UTC)
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Time Slots Pane -->
+                <div class="slots-pane">
+                  <p class="slots-date-heading" id="slots-date-heading">
+                    Select a date
+                  </p>
+                  <div
+                    class="slots-list"
+                    id="slots-list"
+                    role="listbox"
+                    aria-label="Available time slots"
+                  >
+                    <!-- Time slots generated by app.js -->
+                  </div>
+                  <button
+                    type="button"
+                    class="ghost-link-btn slots-skip-btn"
+                    id="skip-slot-btn"
+                  >
+                    Flexible timing? Skip &rarr;
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- ============================================================
+               STEP 3: ENTER DETAILS (Calendly Final Form)
+               ============================================================ -->
+            <div class="step-panel hidden" id="panel-step-3">
+              <div class="panel-header">
+                <h2 class="panel-title">Enter Details</h2>
+                <p class="panel-desc">
+                  Provide your name and email to confirm your personalized
+                  software walkthrough.
+                </p>
+              </div>
+
+              <!-- Compact Booking Recap Strip -->
+              <div class="recap-strip" id="details-recap-strip">
+                <div class="recap-info">
+                  <strong id="recap-product-name">Software</strong>
+                  <span id="recap-slot-text">Flexible date &amp; time</span>
+                </div>
+                <button
+                  type="button"
+                  class="recap-edit-btn"
+                  id="edit-schedule-btn"
+                >
+                  Change
+                </button>
+              </div>
+
+              <form id="demo-form" novalidate>
+                <!-- Anti-spam honeypot field -->
+                <div class="hp-field" aria-hidden="true">
+                  <label for="company_website">Leave this field empty</label>
+                  <input
+                    type="text"
+                    id="company_website"
+                    name="company_website"
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                </div>
+
+                <!-- Full Name -->
+                <div class="form-group" id="group-name">
+                  <label for="user-name" class="field-label">
+                    Name <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <input
+                      type="text"
+                      id="user-name"
+                      name="user_name"
+                      class="text-input"
+                      placeholder="e.g. Aarav Patel"
+                      autocomplete="name"
+                      maxlength="80"
+                      required
+                      aria-describedby="name-error"
+                    />
+                    <span class="valid-badge" aria-hidden="true">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </span>
+                  </div>
+                  <p class="error-msg" id="name-error" role="alert"></p>
+                </div>
+
+                <!-- Email Address -->
+                <div class="form-group" id="group-email">
+                  <label for="user-email" class="field-label">
+                    Email
+                    <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <input
+                      type="email"
+                      id="user-email"
+                      name="user_email"
+                      class="text-input"
+                      placeholder="you@company.com"
+                      autocomplete="email"
+                      maxlength="120"
+                      required
+                      aria-describedby="email-error email-suggestion"
+                    />
+                    <span class="valid-badge" aria-hidden="true">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                    </span>
+                  </div>
+                  <div
+                    class="typo-suggestion hidden"
+                    id="email-suggestion"
+                    role="status"
+                  >
+                    Did you mean
+                    <button
+                      type="button"
+                      class="typo-btn"
+                      id="typo-fix-btn"
+                    ></button
+                    >?
+                  </div>
+                  <p class="error-msg" id="email-error" role="alert"></p>
+                </div>
+
+                <!-- Notes (Optional) -->
+                <div class="form-group">
+                  <div class="label-row">
+                    <label for="user-notes" class="field-label">
+                      Please share anything that will help prepare for our
+                      meeting <span class="muted-tag">(Optional)</span>
+                    </label>
+                    <span class="char-count" id="notes-counter">0 / 400</span>
+                  </div>
+                  <textarea
+                    id="user-notes"
+                    name="user_notes"
+                    class="text-input textarea-input"
+                    rows="3"
+                    maxlength="400"
+                    placeholder="Organization name, team size, or specific features you want to explore..."
+                  ></textarea>
+                </div>
+
+                <!-- Form-level Error / Status Alert -->
+                <div
+                  class="alert-box hidden"
+                  id="form-alert"
+                  role="alert"
+                ></div>
+
+                <!-- Schedule Event CTA -->
+                <div class="form-submit-row">
+                  <button
+                    type="submit"
+                    class="primary-btn schedule-submit-btn"
+                    id="submit-btn"
+                  >
+                    <span class="btn-content" id="btn-content">
+                      <span>Schedule Event</span>
+                    </span>
+                    <span class="btn-loading hidden" id="btn-loading">
+                      <span class="spinner" aria-hidden="true"></span>
+                      <span>Scheduling your demo...</span>
+                    </span>
+                  </button>
+                </div>
+
+                <p class="form-footnote">
+                  By proceeding, your booking details will be emailed directly
+                  to Authzen Intelligence via SMTP. No database is used.
+                </p>
+              </form>
+            </div>
+
+            <!-- ============================================================
+               STEP 4: CONFIRMED MEETING SCREEN ("You are scheduled!")
+               ============================================================ -->
+            <div
+              class="step-panel hidden"
+              id="panel-success"
+              aria-live="polite"
+            >
+              <div class="success-wrap">
+                <div
+                  class="success-icon-wrap"
+                  id="success-icon-wrap"
+                  aria-hidden="true"
+                >
+                  <svg
+                    width="28"
+                    height="28"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+
+                <span class="success-badge hidden" id="preview-mode-badge"
+                  >Preview Mode — Email Not Sent Yet</span
+                >
+                <h2 class="success-title" id="success-title">
+                  You are scheduled!
+                </h2>
+                <p class="success-desc" id="success-desc">
+                  Your demo request has been emailed to Authzen Intelligence. A
+                  confirmation and meeting link will follow shortly.
+                </p>
+
+                <!-- Calendly-Style Confirmed Event Card -->
+                <div class="confirmed-event-card">
+                  <div class="confirmed-event-head">
+                    <h3 class="confirmed-event-title" id="receipt-software">
+                      —
+                    </h3>
+                    <span class="ref-chip" id="receipt-ref">AZ-0000</span>
+                  </div>
+
+                  <ul class="confirmed-meta-list">
+                    <li>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"
+                        ></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                      </svg>
+                      <span
+                        ><strong id="receipt-name">—</strong> (<span
+                          id="receipt-email"
+                          >—</span
+                        >)</span
+                      >
+                    </li>
+                    <li>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect
+                          x="3"
+                          y="4"
+                          width="18"
+                          height="18"
+                          rx="2"
+                          ry="2"
+                        ></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                      </svg>
+                      <span id="receipt-schedule"
+                        >Flexible date &amp; time</span
+                      >
+                    </li>
+                    <li>
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path
+                          d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                        ></path>
+                      </svg>
+                      <span id="receipt-timezone">Asia/Kolkata</span>
+                    </li>
+                    <li class="hidden" id="receipt-notes-row">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                        ></path>
+                      </svg>
+                      <span id="receipt-notes">—</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Email Payload Preview (shown ONLY in Setup Preview Mode) -->
+                <div class="payload-preview hidden" id="payload-preview">
+                  <div class="payload-preview-header">
+                    <span>Outgoing SMTP Email Preview</span>
+                    <button
+                      type="button"
+                      class="link-btn"
+                      id="open-setup-from-receipt"
+                    >
+                      Configure smtp-config.php &rarr;
+                    </button>
+                  </div>
+                  <pre class="payload-code" id="payload-code"></pre>
+                </div>
+
+                <div class="success-actions">
+                  <button
+                    type="button"
+                    class="primary-btn hidden"
+                    id="download-ics-btn"
+                  >
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line x1="16" y1="2" x2="16" y2="6"></line>
+                      <line x1="8" y1="2" x2="8" y2="6"></line>
+                      <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                    <span>Add to Calendar (.ics)</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="secondary-btn"
+                    id="reset-form-btn"
+                  >
+                    Schedule Another Demo
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Quick Setup Guide Modal -->
+    <div
+      class="modal-backdrop hidden"
+      id="setup-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="setup-modal-title"
+    >
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 class="modal-title" id="setup-modal-title">
+              Configure Your Custom SMTP (cPanel / No Node.js)
+            </h2>
+            <p class="modal-subtitle">
+              Enter your SMTP details securely inside
+              <code>smtp-config.php</code> on your cPanel server — your password
+              is never exposed in browser JavaScript.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="modal-close-btn"
+            aria-label="Close setup guide"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <ol class="setup-steps">
+            <li>
+              <strong>Open <code>smtp-config.php</code></strong> and verify your
+              SMTP <code>host</code>, <code>port</code> (<code>465</code> SSL or
+              <code>587</code> TLS), <code>username</code>,
+              <code>password</code>, and <code>to_email</code>.
+            </li>
+            <li>
+              <strong>Upload to cPanel:</strong> Place
+              <code>smtp-config.php</code> in
+              <code>/home/&lt;user&gt;/private/smtp-config.php</code>
+              (permissions <code>0600</code>) and upload the web files +
+              <code>send-demo.php</code> + <code>.htaccess</code> into
+              <code>public_html/demo/</code>.
+            </li>
+            <li>
+              <strong>Done!</strong> Open your domain URL — the navbar pill
+              turns green (<strong>Live SMTP Connected</strong>) and every
+              scheduled demo emails <code>info@authzeni.in</code> directly.
+            </li>
+          </ol>
+
+          <div class="template-box">
+            <div class="template-box-header">
+              <span>smtp-config.php Example (cPanel / Custom SMTP)</span>
+              <button type="button" class="copy-btn" id="copy-template-btn">
+                Copy Config
+              </button>
+            </div>
+            <pre class="template-code" id="emailjs-template-sample">
+'host'       => 'mail.altishub.in',
+'port'       => 465,                  // 465 (ssl) or 587 (tls)
+'encryption' => 'ssl',                // 'ssl', 'tls', or 'none'
+'username'   => 'no-reply@altishub.in',
+'password'   => 'YOUR_SMTP_PASSWORD',
+'from_email' => 'no-reply@altishub.in',
+'to_email'   => 'info@authzeni.in',</pre
+            >
+          </div>
+
+          <p class="modal-note">
+            <strong>Hosting without PHP (e.g. GitHub Pages / Netlify)?</strong>
+            Open <code>config.js</code> and change <code>provider</code> to
+            <code>"emailjs"</code>, <code>"web3forms"</code>, or
+            <code>"formsubmit"</code>.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Official EmailJS Browser SDK v4 (only used if provider is switched to "emailjs") -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+      defer
+    ></script>
+    <script src="config.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

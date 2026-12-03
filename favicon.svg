@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AZ Favicon">
+  <defs>
+    <linearGradient id="az-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="52%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <radialGradient id="az-sheen" cx="22%" cy="16%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="az-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Base -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#az-bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#az-sheen)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" fill="none" stroke="url(#az-border)" stroke-width="1.5" />
+
+  <!-- Subtle Depth Shadow Under AZ -->
+  <g transform="translate(0, 1.4)" fill="#0F172A" opacity="0.22">
+    <path fill-rule="evenodd" d="M18.2 19H23.8L31.8 45H26.2L24.5 39.2H17.5L15.8 45H10.2L18.2 19ZM21 24.8L18.7 34.4H23.3L21 24.8Z" />
+    <path d="M35 19H53.5V23.8L41.4 40.2H53.8V45H34.5V40.2L46.6 23.8H35V19Z" />
+  </g>
+
+  <!-- Crisp Geometric Vector "AZ" Monogram -->
+  <g fill="#FFFFFF">
+    <!-- Letter A -->
+    <path fill-rule="evenodd" d="M18.2 19H23.8L31.8 45H26.2L24.5 39.2H17.5L15.8 45H10.2L18.2 19ZM21 24.8L18.7 34.4H23.3L21 24.8Z" />
+    <!-- Letter Z -->
+    <path d="M35 19H53.5V23.8L41.4 40.2H53.8V45H34.5V40.2L46.6 23.8H35V19Z" />
+  </g>
+
+  <!-- Subtle Cyan Accent Dot -->
+  <circle cx="53.5" cy="12" r="2.6" fill="#38BDF8" opacity="0.9" />
+</svg>

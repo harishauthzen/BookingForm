@@ -1,0 +1,10 @@
+# Never commit real SMTP credentials or local environment secrets
+smtp-config.php
+.env
+.env.*
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
